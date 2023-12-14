@@ -8,12 +8,16 @@ This page is the landing page of my app.
 It welcomes users to Jimmy's Piano Shop and displays two buttons: "Sell Piano" and "Piano Details."
 Each button is a link that navigates the user to the corresponding pages.
 
+<img width="794" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/eec2f368-cfe2-46ec-b809-cf9e42385326">
 
 2. Sell Piano Page (Sell.js):
 This page allows users to enter details about a piano they want to sell.
 Users can select the piano's status (new or used), enter the brand, upload an image, and set a price.
 Upon submission, the piano details are sent to the server (POST request to /api/piano) for storage in the database.
 After successful submission, users are redirected to the home page.
+
+<img width="584" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/007f3146-dd2d-447b-8b6e-d62475c234b5">
+
 
 3. Piano Details Page (PianoDetails.js):
 This page displays a list of pianos available for sale.
@@ -22,12 +26,17 @@ The Piano component renders individual PianoItem components for each piano.
 Each piano item includes details like status, brand, price, and an option to edit or delete the piano.
 Users can click on the "Edit" button to navigate to the Edit Piano page or click "Delete" to remove the piano from the list.
 
+<img width="512" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/b2b9a6e4-2c45-4057-8173-59628d5c5010">
+
+
 4. Edit Piano Page (Edit.js):
 This page allows users to edit the details of a specific piano.
 The piano details are fetched from the server (GET request to /api/piano/:id) based on the piano's ID.
 Users can modify the piano's status, brand, image, and price.
 Upon submission, the updated piano details are sent to the server (PUT request to /api/piano/:id) for database update.
 After successful editing, users are redirected to the Piano Details page.
+
+<img width="513" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/b97034cd-2d02-4356-9e2a-4d2b6fd70b4f">
 
 5. Components (Piano.js, PianoItem.js):
 The Piano component is responsible for rendering a list of pianos using the PianoItem component.
