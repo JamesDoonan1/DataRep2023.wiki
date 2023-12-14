@@ -45,3 +45,8 @@ The PianoItem component displays the details of an individual piano, including i
 6. App Component (App.js):
 This component sets up the overall structure of the application.
 It includes a navigation bar with links to the Home, Sell Piano, and Piano Details pages.
+
+7.MongoDB
+MongoDB is used as the database to store and manage piano details.
+
+![image](https://github.com/JamesDoonan1/DataRep2023/assets/124049432/592d2fac-bfd6-4c5b-b851-109ae2f4e463)
