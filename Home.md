@@ -36,7 +36,7 @@ Users can modify the piano's status, brand, image, and price.
 Upon submission, the updated piano details are sent to the server (PUT request to /api/piano/:id) for database update.
 After successful editing, users are redirected to the Piano Details page.
 
-<img width="513" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/b97034cd-2d02-4356-9e2a-4d2b6fd70b4f">
+<img width="502" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/f67a85a0-1bfd-480b-8dee-286ffa4e0fad">
 
 5. Components (Piano.js, PianoItem.js):
 The Piano component is responsible for rendering a list of pianos using the PianoItem component.
