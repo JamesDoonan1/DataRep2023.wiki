@@ -16,7 +16,7 @@ Users can select the piano's status (new or used), enter the brand, upload an im
 Upon submission, the piano details are sent to the server (POST request to /api/piano) for storage in the database.
 After successful submission, users are redirected to the home page.
 
-<img width="584" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/007f3146-dd2d-447b-8b6e-d62475c234b5">
+<img width="511" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/626ac32d-6ee0-42aa-a1bd-0cd3e3ad430c">
 
 
 3. Piano Details Page (PianoDetails.js):
