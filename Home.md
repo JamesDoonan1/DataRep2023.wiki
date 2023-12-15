@@ -24,9 +24,11 @@ This page displays a list of pianos available for sale.
 Pianos are fetched from the server (GET request to /api/piano) and displayed using the Piano component.
 The Piano component renders individual PianoItem components for each piano.
 Each piano item includes details like status, brand, price, and an option to edit or delete the piano.
+*****There is a filter option added for innovation purposes. The user can filter the piano by brand.****
 Users can click on the "Edit" button to navigate to the Edit Piano page or click "Delete" to remove the piano from the list.
 
-<img width="512" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/b2b9a6e4-2c45-4057-8173-59628d5c5010">
+<img width="497" alt="image" src="https://github.com/JamesDoonan1/DataRep2023/assets/124049432/01113b3a-0105-49a9-a8e3-3f1e54b10bf0">
+
 
 
 4. Edit Piano Page (Edit.js):
